@@ -1,8 +1,0 @@
-[
-  {
-    "EventBusName": "AwsCdkEventdrivenDemoStackOrdersBus2C2A9721",
-    "Source": "demo.orders",
-    "DetailType": "OrderCancelled",
-    "Detail": "{\"orderId\":\"o-10\"}"
-  }
-]
